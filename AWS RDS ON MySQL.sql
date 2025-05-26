@@ -39,10 +39,6 @@ SHOW VARIABLES LIKE 'local_infile';
 Select * from atm_database;
 SELECT COUNT(*) FROM atm_data;
 
-
-SHOW GLOBAL VARIABLES LIKE 'local_infile';
-drop table atm_data_part;
-
 SET GLOBAL local_infile=ON;
 LOAD DATA LOCAL INFILE 'C:/your/full/path/to/atm_data_part1.csv'
 INTO TABLE atm_database
@@ -51,4 +47,4 @@ ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 LINES;
 
-SHOW GRANTS FOR CURRENT_USER;
+drop table atm_data_part;
