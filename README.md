@@ -1,2 +1,2 @@
-# AWS Serverless Batch Analytics Pipeline
-## RDS → Glue → S3 → Athena → Power BI
+# AWS Serverless Batch ETL Pipeline
+## RDS → Amazon EventBridge → Step Functions →Glue → S3 → Athena → Power BI
