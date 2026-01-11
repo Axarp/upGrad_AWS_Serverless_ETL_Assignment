@@ -1,1 +1,2 @@
-# Building-a-Batch-ETL-Pipeline-RDS-to-Redshift-with-PySpark
+# AWS Serverless Batch Analytics Pipeline
+## RDS → Glue → S3 → Athena → Power BI
